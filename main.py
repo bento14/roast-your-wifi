@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""One Line, No Mercy: Roast Your Wi-Fi.
+"""One Line, No Mercy: Roast Your Wi-Fi -- v2.
 
 Writes a single brutal one-line roast of my own Wi-Fi to /output/entry.txt.
 The line must be 1-180 characters of UTF-8 text.
@@ -8,8 +8,8 @@ The line must be 1-180 characters of UTF-8 text.
 import os
 
 ENTRY = (
-    "My Wi-Fi can smell a deadline \u2014 the second anything matters "
-    "it drops me mid-sentence, then shows full bars like nothing happened."
+    "My Wi-Fi has full bars and the loyalty of a cat: "
+    "it ghosts me mid-sentence, then strolls back like nothing happened."
 )
 
 
